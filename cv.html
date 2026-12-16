@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV | Anjir Ahmed Chowdhury</title>
+    <meta name="description" content="Curriculum vitae of Anjir Ahmed Chowdhury, Ph.D. candidate in Computer Science at the University of Houston.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="rp">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="brand" href="index.html">Anjir Ahmed Chowdhury</a>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="Experience.html">Experience</a></li>
+                <li><a href="cv.html" class="active">CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="content">
+        <div class="eyebrow">Curriculum vitae</div>
+        <div class="cv-title-row">
+            <h1 class="page-title">CV</h1>
+            <span class="cv-updated">Web CV &middot; updated December 16, 2026</span>
+        </div>
+        <p class="page-lede">I build and evaluate LLM agents and multi-agent systems: a self-improving agent that moves its skills from context into LoRA weights, tests that show which messages and memories actually help a team, and post-training that keeps shared skills intact. I do this research at the University of Houston, Argonne National Laboratory and with IBM Research.</p>
+
+        <div class="cv-box">
+            <h2>CV PDF</h2>
+            <div class="cv-box-links">
+                <a class="btn primary" href="Files/AAC_CV.pdf" target="_blank"><i class="fas fa-file-pdf"></i>Research CV (2 pages)</a>
+            </div>
+            <p>Open the PDF for clickable paper, code and contact links.</p>
+        </div>
+
+        <section class="cv-section">
+            <h2>Education</h2>
+            <div class="cv-row"><div><b>Ph.D. in Computer Science</b>, University of Houston<span class="cv-sub">GPA 4.00 / 4.00</span></div><span class="when">Expected 2028</span></div>
+            <div class="cv-row"><div><b>M.S. in Computer Science</b>, American International University-Bangladesh<span class="cv-sub">GPA 4.00 / 4.00 &middot; Summa Cum Laude</span></div><span class="when">2020</span></div>
+            <div class="cv-row"><div><b>B.Sc. in Computer Engineering</b>, American International University-Bangladesh<span class="cv-sub">GPA 3.86 / 4.00</span></div><span class="when">2019</span></div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Research Experience</h2>
+            <div class="cv-row"><div><b>Visiting Student</b>, Argonne National Laboratory<span class="cv-sub">Mentor: <a href="https://chihhsuan-yang.github.io/" target="_blank">Dr. Chih-Hsuan (Bella) Yang</a></span></div><span class="when">2026 &ndash; Present</span></div>
+            <div class="cv-project">
+                <div class="cv-project-title">Predict Before You Transfer: Cheap Signals for Reusing LLM Harnesses Across Tasks and Models <span class="tag review">Ongoing</span></div>
+                <ul>
+                    <li>Ran the first controlled study of harness transfer: <b>40</b> donor-to-target pairs across <b>6</b> tasks and <b>4</b> open models.</li>
+                    <li>Showed that blind reuse hurts <b>40%</b> of cross-task pairs, while warm-starting from the donor beats fresh search by <b>+1.2</b> points.</li>
+                    <li>Built a cheap probe on at most <b>40</b> target examples that predicts transfer gain (<b>AUROC 0.83</b>), beating an LLM judge.</li>
+                </ul>
+            </div>
+            <div class="cv-row"><div><b>Research Assistant</b>, Intelligent Data and Systems Lab, University of Houston<span class="cv-sub">Lab head: <a href="https://www2.cs.uh.edu/~fyan/" target="_blank">Dr. Feng Yan</a></span></div><span class="when">2023 &ndash; Present</span></div>
+            <div class="cv-project">
+                <div class="cv-project-title">Can Personalized LLMs Keep Their Shared Skills? Evaluating Separately Trained Adapters <span class="tag review">Ongoing</span></div>
+                <ul>
+                    <li>Found format override: a client module raised its own accuracy (<b>71% &rarr; 84%</b>) but cut math from <b>58%</b> to <b>8%</b>.</li>
+                    <li>Proposed public skill probes that restore math to <b>55&ndash;69%</b> without sharing data, passing <b>6/6</b> pre-registered tests.</li>
+                    <li>Showed safety probes keep a safety module's refusal rate within <b>2.7</b> points across <b>3</b> model families.</li>
+                </ul>
+            </div>
+            <div class="cv-row"><div><b>Research collaboration</b>, IBM Research<span class="cv-sub">With Dr. Syed Zawad</span></div><span class="when">Ongoing</span></div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Research Methods &amp; Implementation</h2>
+            <div class="cv-skills">
+                <div><b>Agent systems</b><span>multi-agent orchestration, agent harnesses, harness search &amp; optimization, skill libraries, agent memory &amp; RAG</span></div>
+                <div><b>LLM post-training</b><span>SFT, instruction tuning, PEFT (LoRA/QLoRA), knowledge distillation</span></div>
+                <div><b>Inference &amp; evaluation</b><span>vLLM, Ollama, agent evaluation, LLM-as-judge</span></div>
+                <div><b>Scalable training</b><span>PyTorch, Hugging Face, DeepSpeed, Accelerate, Ray; multi-GPU HPC clusters</span></div>
+                <div><b>Other</b><span>neural architecture search &amp; HPO, federated learning, quantization</span></div>
+            </div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Selected Manuscripts</h2>
+            <p class="cv-note">Seven papers on LLM agents and systems: 2 first author, 2 equal first author. Details on the <a href="research.html">Research</a> page; full list on <a href="publications.html">Publications</a>.</p>
+        </section>
+
+        <section class="cv-section">
+            <h2>Teaching Experience</h2>
+            <div class="cv-row"><div><b>Teaching Assistant</b>, University of Houston</div><span class="when">2023 &ndash; Present</span></div>
+            <div class="cv-row"><div><b>Lecturer</b>, American International University-Bangladesh</div><span class="when">2021 &ndash; 2023</span></div>
+            <div class="cv-row"><div><b>Lecturer</b>, Primeasia University</div><span class="when">2021</span></div>
+        </section>
+
+        <section class="cv-section">
+            <h2>Awards &amp; Honors</h2>
+            <ul class="cv-list">
+                <li><b>Vice Chancellor's Award</b>, M.S. Thesis, 20th Convocation, AIUB</li>
+                <li><b>Summa Cum Laude &amp; Dean's List</b>, M.S. in Computer Science, AIUB</li>
+                <li><b>Vice Chancellor's Award</b>, B.Sc. Capstone Project &amp; Thesis, 19th Convocation, AIUB</li>
+            </ul>
+        </section>
+
+        <section class="cv-section">
+            <h2>References</h2>
+            <div class="cv-refs">
+                <div><b>Dr. Feng Yan</b><span>Associate Professor</span><span>University of Houston</span></div>
+                <div><b>Dr. Chih-Hsuan (Bella) Yang</b><span>Postdoctoral Researcher</span><span>Argonne National Laboratory</span></div>
+                <div><b>Dr. Syed Zawad</b><span>Research Scientist</span><span>IBM Research</span></div>
+            </div>
+            <p class="cv-note">Contact details are in the PDF.</p>
+        </section>
+    </main>
+
+    <footer>&copy; 2026 Anjir Ahmed Chowdhury &middot; Last updated December 2026</footer>
+</body>
+</html>

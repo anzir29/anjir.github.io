@@ -1,168 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research - Anjir Ahmed Chowdhury</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Research | Anjir Ahmed Chowdhury</title>
+    <meta name="description" content="Seven research projects by Anjir Ahmed Chowdhury on LLM agents, multi-agent systems, agent memory, agent evaluation and LLM post-training.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-
-<body>
-    <header>
-        <nav class="navbar">
-            <div class="site-title">
-                <a href="index.html">Anjir's Homepage</a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="news.html">News</a></li>
-                <li><a href="Files/AAC_CV.pdf"
-                        target="_blank">CV</a></li>
-                <li><a href="https://scholar.google.com/citations?user=8Ky_ZLUAAAAJ&hl=en&oi=ao"
-                        target="_blank">Publication</a></li>
-                <li><a href="research.html">Research</a></li>
+<body class="rp">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="brand" href="index.html">Anjir Ahmed Chowdhury</a>
+            <ul>
+                <li><a href="index.html">About</a></li>
+                <li><a href="research.html" class="active">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
                 <li><a href="Experience.html">Experience</a></li>
+                <li><a href="cv.html">CV</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="main-content">
-        <!-- Left Column - Fixed Profile Section -->
-        <div class="left-column">
-            <section class="profile-section">
-                <img src="Resources/Profilepicture.jpg" alt="Profile Picture">
-                <div class="profile-header">
-                    <h1 class="profile-name">Anjir Ahmed Chowdhury</h1>
-                    <div class="profile-title">Research Assistant & PhD Candidate @ University of Houston</div>
-                    <div class="profile-subtitle">Large Language Models (LLMs)</div>
-                </div>
-                <div class="profile-links">
-                    <ul class="link-list">
-                        <li>
-                            <a href="https://www2.cs.uh.edu/~fyan/research.html" target="_blank">
-                                <span class="link-icon"><i class="fas fa-location-dot" style="color:#000;"></i></span>
-                                <span>Intelligent Data and Systems Lab</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.google.com/maps/place/Houston,+TX" target="_blank">
-                                <span class="link-icon"><i class="fas fa-location-dot" style="color:#000;"></i></span>
-                                <span>Houston, TX, USA</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="mailto:aachowd4@cougarnet.uh.edu">
-                                <span class="link-icon"><i class="fas fa-envelope" style="color:#000;"></i></span>
-                                <span>Email</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/anjir29/">
-                                <span class="link-icon"><i class="fab fa-linkedin" style="color:#0A66C2;"></i></span>
-                                <span>LinkedIn</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/anzir29">
-                                <span class="link-icon"><i class="fab fa-github"></i></span>
-                                <span>GitHub</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://scholar.google.com/citations?user=8Ky_ZLUAAAAJ&hl=en">
-                                <span class="link-icon"><i class="fas fa-graduation-cap"
-                                        style="color:#4285F4;"></i></span>
-                                <span>Google Scholar</span>
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </section>
+    <main id="content">
+        <h1 class="page-title">Research</h1>
+        <p class="page-lede">I measure what each part of an LLM agent system contributes (a message, a memory, a skill or an adapter), and then decide whether that contribution belongs in the context or in the weights. These seven papers are the core of that work. For the complete list, see <a href="publications.html">Publications</a>.</p>
 
-            <!-- Highlited News Section under Profile -->
-            <section class="News-under-profile">
-                <h2 class="section-title">📰 Highlited News</h2>
-
-                <article class="news-card">
-                    <a href="#">
-                        <h5>📢Attended NeurIPS 2025</h5>
-                    </a>
-                </article>
-
-                <article class="news-card">
-                    <a href="#">
-                        <h5>📌Received Bangladesh–Sweden Trust Fund (BSTF) Travel Grant</h5>
-                    </a>
-                </article>
-
-                <article class="news-card">
-                    <a href="#">
-                        <h5>🧾Passed PhD RCE (Candidacy Exam)</h5>
-                    </a>
-                </article>
-            </section>
+        <div class="stats-strip">
+            <div class="stat"><span class="stat-num">7</span><span class="stat-label">papers in the pipeline</span></div>
+            <div class="stat"><span class="stat-num">2</span><span class="stat-label">first author</span></div>
+            <div class="stat"><span class="stat-num">2</span><span class="stat-label">equal-first author</span></div>
+            <div class="stat"><span class="stat-num">4</span><span class="stat-label">venues: ICLR, AAAI, AAMAS, ACL ARR</span></div>
         </div>
 
-        <!-- Right Column - Research Content -->
-        <div class="right-column">
-            <section class="research-under-profile">
-                <h2 class="section-title">🔬 Ongoing Research</h2>
+        <!-- At a glance -->
+        <section class="toc">
+            <h2 class="toc-title">At a glance</h2>
+            <ol>
+                <li><a href="#practice"><span class="n">01</span><span class="t">From Practice to Model Weights</span><span class="v">ICLR 2027</span><span class="r first">First author</span></a></li>
+                <li><a href="#adapters"><span class="n">02</span><span class="t">Can Personalized LLMs Keep Their Shared Skills?</span><span class="v">ACL ARR</span><span class="r first">First author</span></a></li>
+                <li><a href="#wrong-but-useful"><span class="n">03</span><span class="t">Wrong but Useful</span><span class="v">AAAI 2027</span><span class="r equal">Equal first</span></a></li>
+                <li><a href="#memory"><span class="n">04</span><span class="t">What Is This Memory Useful For?</span><span class="v">AAMAS 2027</span><span class="r equal">Equal first</span></a></li>
+                <li><a href="#safe-to-omit"><span class="n">05</span><span class="t">Safe to Omit, Worth Omitting?</span><span class="v">ICLR 2027</span><span class="r">Co-author</span></a></li>
+                <li><a href="#lam"><span class="n">06</span><span class="t">LAM: Lossy Agent Memory</span><span class="v">ICLR 2027</span><span class="r">Co-author</span></a></li>
+                <li><a href="#prenas"><span class="n">07</span><span class="t">PRENAS</span><span class="v">In preparation</span><span class="r">Co-author</span></a></li>
+            </ol>
+        </section>
 
-                <article class="research-card">
-                    <span class="research-tag">Ongoing</span>
-                    <h3>Synthetic Data & Prompt Engineering for LLM Alignment</h3>
-                    <p><strong>A. A. Chowdhury</strong>, S. Zawad, and F. Yan</p>
-                    <p><strong>Summary : </strong> Developed prompt-optimized synthetic data pipelines to improve LLM alignment through instruction design, 
-                        synthetic dataset creation, and multi-stage fine-tuning. Closely collaborating with Dr. Syed Zawad <strong>(IBM Research)</strong> as the lead student, 
-                        contributing extensively across development, experimentation, and evaluation. </p>
+        <!-- 01 -->
+        <span id="harnesses" class="anchor"></span><span id="post-training" class="anchor"></span>
+        <article class="project" id="practice">
+            <div class="project-fig"><img src="Resources/research/practice.svg" alt="Diagram: practice problems go to an agent, an acceptance gate keeps repairs, skills enter a library, and an LNIS trigger decides when to consolidate the library into a QLoRA adapter and reset it."></div>
+            <div class="project-head">
+                <span class="pnum">01</span>
+                <span class="badge venue">ICLR 2027 &middot; Under review</span>
+                <span class="badge role first">First author</span>
+                <span class="badge topic">Agent harnesses &middot; Post-training</span>
+            </div>
+            <h2 class="project-title">From Practice to Model Weights: Consolidating the Skill Library of a Self-Improving LLM Agent into LoRA</h2>
+            <p class="authors"><b>Anjir Ahmed Chowdhury</b>, Chih-Hsuan Yang, Syed Zawad, Xinyang Li, Rajeev Thakur, Feng Yan</p>
+            <div class="project-grid">
+                <p class="tldr">A self-improving agent can store tested skills in a library, but every stored skill costs context on every later problem. The harness admits skills through an acceptance gate that weighs repairs against regressions. A trigger called LNIS, built from statistics the harness already logs, decides when to train a QLoRA adapter on the retained skills and empty the library.</p>
+                <ul class="results">
+                    <li><b>5.6&ndash;5.8&times;</b> less held-out input context</li>
+                    <li><b>34&ndash;39%</b> fewer practice tokens</li>
+                    <li><b>45&ndash;55%</b> less practice time, training included</li>
+                    <li><b>No loss</b> in held-out accuracy on LiveCodeBench</li>
+                </ul>
+            </div>
+            <div class="btns"><span class="pending"><i class="fas fa-hourglass-half"></i>Manuscript under review. Links will be added when public.</span></div>
+        </article>
 
-                    <p><strong> Contributions: </strong> (i) Designed persona-based prompts to generate <strong>synthetic data</strong> for reasoning, math, coding, and instruction tasks.
-                        (ii) Implemented multi-stage training with iterative <strong>SFT</strong> updates.
-                        (iii) Fine-tuned <strong>LLaMA-3.1 8B</strong> and <strong>Qwen2.5 7B</strong> using multi-GPU <strong>distributed training</strong>.
-                        (iv) Used <strong>Ollama</strong> and <strong>vLLM</strong> for efficient inference and evaluated models with <strong>LM Eval Harness</strong>.</p>
-                </article>
+        <!-- 02 -->
+        <article class="project" id="adapters">
+            <span id="evaluation" class="anchor"></span>
+            <div class="project-fig"><img src="Resources/research/adapters.svg" alt="Diagram of a client adapter stacked on shared skill and safety adapters, with a bar chart: the client adapter raises owner accuracy from 71 to 84 but drops GSM8K from 58 to 8; training with public skill probes restores GSM8K to 55."></div>
+            <div class="project-head">
+                <span class="pnum">02</span>
+                <span class="badge venue">ACL Rolling Review &middot; Under review</span>
+                <span class="badge role first">First author</span>
+                <span class="badge topic">Agent evaluation &middot; Adapters</span>
+            </div>
+            <h2 class="project-title">Can Personalized LLMs Keep Their Shared Skills? Evaluating Separately Trained Adapters</h2>
+            <p class="authors"><b>Anjir Ahmed Chowdhury</b>, Syed Zawad, Chih-Hsuan Yang, Xu Dong, Xiaolong Ma, Feng Yan</p>
+            <div class="project-grid">
+                <p class="tldr">A provider serves shared skill and safety adapters, and each team adds its own client adapter. Testing each part alone is not enough: a client adapter that improves its owner's answers can override a shared reasoning skill, a failure we call <em>format override</em>. Training each client to leave a small public pool of skill probes unchanged restores the skill without pooling private data.</p>
+                <ul class="results">
+                    <li><b>57.6% &rarr; 7.9%</b> GSM8K once a client adapter is added</li>
+                    <li><b>34&ndash;65 pt</b> drops across Qwen2.5, LLaMA-3.1 and Gemma-2</li>
+                    <li><b>6 of 6</b> pre-registered tests passed with skill probes</li>
+                    <li><b>&le; 2.7 pt</b> change in safety refusal rates</li>
+                </ul>
+            </div>
+            <div class="btns"><span class="pending"><i class="fas fa-hourglass-half"></i>Manuscript under review. Links will be added when public.</span></div>
+        </article>
 
-                <article class="research-card">
-                    <span class="research-tag">ICLR'26</span>
-                    <h3>PEML: Parameter-efficient Multi-Task Learning with Optimized Continuous Prompts</h3>
-                    <p><strong>A. A. Chowdhury</strong>, S. Zawad, X. Ma, X. Dong, and F. Yan</p>
-                    <p><strong>Summary: </strong> Proposed a unified <strong>parameter-efficient framework</strong> for <strong>multi-task learning</strong>, 
-                        integrating <strong>prompt optimization</strong> with <strong>low-rank adaptation</strong> to improve performance across NLP benchmarks. 
-                        Working closely with Dr. Syed Zawad <strong>(IBM Research)</strong> and receiving support from Dr. Xiaolong Ma <strong>(Argonne National Laboratory)</strong>. 
-                        Serving as the lead student overseeing model design, training workflows, and experimental evaluation. </p>
+        <!-- 03 -->
+        <span id="multi-agent" class="anchor"></span><span id="science" class="anchor"></span>
+        <article class="project" id="wrong-but-useful">
+            <div class="project-fig"><img src="Resources/research/wrong-but-useful.svg" alt="Diagram: a recruiter sends a problem to three hypothesizers, one of whose messages has a wrong answer; the integrator is replayed with and without that message, and success is higher with it."></div>
+            <div class="project-head">
+                <span class="pnum">03</span>
+                <span class="badge venue">AAAI 2027 &middot; Under review</span>
+                <span class="badge role equal">Equal first author</span>
+                <span class="badge topic">Multi-agent systems &middot; AI for science</span>
+            </div>
+            <h2 class="project-title">Wrong but Useful: Trajectory Value Beyond Answer Correctness in Multi-Agent Messages</h2>
+            <p class="authors">Chih-Hsuan Yang*, <b>Anjir Ahmed Chowdhury</b>*, Cheng-Hau Yang, Weijian Zheng, Fernando Llorente, Xiaolong Ma, Xinyang Li, Eliu A. Huerta, Feng Yan, Ian T. Foster, Rajeev Thakur <span class="eq">* equal contribution</span></p>
+            <div class="project-grid">
+                <p class="tldr">In a recruiter&ndash;hypothesizer&ndash;integrator pipeline, a message can carry a wrong answer and still raise the integrator's success. We measure this <em>trajectory value</em> by replaying the integrator with and without each message, across five science and math benchmarks and two model families.</p>
+                <ul class="results">
+                    <li><b>34 of 73</b> selected wrong-answer messages confirmed in fresh 20-repeat retests</li>
+                    <li><b>+1.61 pt</b> for message-specific selection over the best correctness-only rule</li>
+                    <li><b>42&ndash;45%</b> of answer flips caused by wrong-answer messages are helpful</li>
+                    <li><b>5</b> benchmarks: Omni-MATH-2, JEEBench, SciBench, LAB-Bench, MaScQA</li>
+                </ul>
+            </div>
+            <div class="btns">
+                <a class="btn primary" href="https://chihhsuan-yang.github.io/AAAI_Wrong-but-Useful/" target="_blank"><i class="fas fa-globe"></i>Project page</a>
+                <a class="btn" href="https://arxiv.org/abs/2608.14375" target="_blank"><i class="fas fa-file-lines"></i>arXiv</a>
+                <a class="btn" href="https://arxiv.org/pdf/2608.14375" target="_blank"><i class="fas fa-file-pdf"></i>PDF</a>
+                <a class="btn" href="https://github.com/ChihHsuan-Yang/AAAI_Wrong-but-Useful" target="_blank"><i class="fab fa-github"></i>Code</a>
+                <a class="btn" href="https://huggingface.co/datasets/AgentsSci/AAAI_Wrong-but-Useful" target="_blank"><i class="fas fa-database"></i>Dataset</a>
+            </div>
+        </article>
 
-                        <p><strong> Contributions: </strong>(i) Built <strong>PEML</strong> by integrating <strong>PrefixNAS</strong> for prompt search with <strong>LoRA</strong> adaptation.
-                        (ii) Evaluated on <strong>GLUE</strong>, <strong>SuperGLUE</strong>, and <strong>MMLU</strong>, achieving up to <strong>6.67%</strong> average gains over SOTA.
-                        (iii) Created an automated <strong>NAS module</strong> to optimize prompts and reduce manual tuning.
-                        (iv) Achieved efficient resource use with reduced <strong>VRAM overhead</strong>. </p>
-                </article>
+        <!-- 04 -->
+        <article class="project" id="memory">
+            <div class="project-fig"><img src="Resources/research/memory.svg" alt="Diagram: a task-blind writer turns agent history into raw, summary or structured memories; a frozen reader answers with and without them; raw memories gain about +0.35 while summaries and structured records gain about zero."></div>
+            <div class="project-head">
+                <span class="pnum">04</span>
+                <span class="badge venue">AAMAS 2027 &middot; Under review</span>
+                <span class="badge role equal">Equal first author</span>
+                <span class="badge topic">Agent memory &middot; Evaluation</span>
+            </div>
+            <h2 class="project-title">What Is This Memory Useful For? Measuring Task-Conditioned Utility in Long-Term Agent Memory</h2>
+            <p class="authors">Chih-Hsuan Yang*, <b>Anjir Ahmed Chowdhury</b>*, Feng Yan, Rajeev Thakur <span class="eq">* equal contribution</span></p>
+            <div class="project-grid">
+                <p class="tldr">How useful a memory is depends on the task it will serve, so we measure task-conditioned utility instead of a fixed importance score. A task-blind writer stores memories once, and a frozen reader answers each task with and without them, giving a paired measure of what each memory adds.</p>
+                <ul class="results">
+                    <li><b>+0.33</b> gain for answer-bearing memories over matched controls (95% CI +0.21 to +0.46)</li>
+                    <li><b>Raw &gt; summaries</b>: about +0.35 vs. near zero, even at fixed total context</li>
+                    <li><b>Generic retrieval</b> misses most answer-bearing memories</li>
+                    <li><b>Public dataset</b> of paired measurements and costs</li>
+                </ul>
+            </div>
+            <div class="btns">
+                <a class="btn primary" href="https://chihhsuan-yang.github.io/AAMAS2027-ConditionalMemory/" target="_blank"><i class="fas fa-globe"></i>Project page</a>
+                <a class="btn" href="https://arxiv.org/abs/2611.03930" target="_blank"><i class="fas fa-file-lines"></i>arXiv</a>
+                <a class="btn" href="https://chihhsuan-yang.github.io/AAMAS2027-ConditionalMemory/paper.pdf" target="_blank"><i class="fas fa-file-pdf"></i>PDF</a>
+                <a class="btn" href="https://github.com/ChihHsuan-Yang/AAMAS2027-ConditionalMemory" target="_blank"><i class="fab fa-github"></i>Code</a>
+                <a class="btn" href="https://huggingface.co/datasets/AgentsSci/AAMAS2027-ConditionalMemory" target="_blank"><i class="fas fa-database"></i>Dataset</a>
+            </div>
+        </article>
 
-                <article class="research-card">
-                    <span class="research-tag">IEEE CCGrid'26</span>
-                    <h3>PRENAS: A Provident and Resource Efficient System for Neural Architecture Search</h3>
-                    <p>X. Dong, X. Ma, <strong>A. A. Chowdhury</strong>, S. Zawad, R. Kettimuthu, and F. Yan</p>
-                    <p><strong>Summary: </strong> Designed and implemented a <strong>resource-efficient NAS system</strong> 
-                        that dynamically allocates computational resources based on architecture <strong>scalability</strong> and <strong>performance prediction</strong> to 
-                        accelerate neural architecture search for <strong>LLM fine-tuning</strong> and <strong>CNN architectures</strong></p>
+        <!-- 05 -->
+        <article class="project" id="safe-to-omit">
+            <div class="project-fig"><img src="Resources/research/safe-to-omit.svg" alt="Diagram: a sender's message can be read or skipped by the receiver; skipping cuts latency, and the question is whether the answer stays the same."></div>
+            <div class="project-head">
+                <span class="pnum">05</span>
+                <span class="badge venue">ICLR 2027 &middot; Under review</span>
+                <span class="badge role">Co-author</span>
+                <span class="badge topic">Multi-agent systems &middot; Efficiency</span>
+            </div>
+            <h2 class="project-title">Safe to Omit, Worth Omitting? Keeping the Answer and Cutting Latency When an LLM Agent Skips Another's Message</h2>
+            <p class="authors">Xinyang Li, Chih-Hsuan Yang, Xiaolong Ma, <b>Anjir Ahmed Chowdhury</b>, Vikram Vasudevan, Rajeev Thakur, Feng Yan</p>
+            <div class="project-grid single">
+                <p class="tldr">When can a receiving agent skip another agent's message without changing its answer, and when does skipping it save enough latency to be worth doing? The paper treats these as two separate questions, <em>safe</em> to omit and <em>worth</em> omitting, and audits each one.</p>
+            </div>
+            <div class="btns">
+                <a class="btn primary" href="https://piedpiperrr.github.io/safe-to-omit/" target="_blank"><i class="fas fa-globe"></i>Project page</a>
+                <a class="btn" href="https://arxiv.org/abs/2611.23570" target="_blank"><i class="fas fa-file-lines"></i>arXiv</a>
+                <a class="btn" href="https://arxiv.org/pdf/2611.23570" target="_blank"><i class="fas fa-file-pdf"></i>PDF</a>
+                <a class="btn" href="https://github.com/Piedpiperrr/safe-to-omit" target="_blank"><i class="fab fa-github"></i>Code</a>
+                <a class="btn" href="https://huggingface.co/datasets/AgentsSci/ICLR2027-SafeToOmit" target="_blank"><i class="fas fa-database"></i>Dataset</a>
+            </div>
+        </article>
 
-                    <p><strong> Contributions:</strong> (i) Built the NAS framework with <strong>RAY</strong> and <strong>Optuna</strong> for scalable, distributed LLM fine-tuning search.
-                    (ii) Integrated distributed training with <strong>Accelerate</strong> and <strong>multi-GPU</strong> profiling to measure architecture scalability.
-                    (iii) Developed <strong>PEFT-NAS-Bench</strong>, an open-source benchmark for prefix-tuning NAS, including hyperparameter and scalability profiling.</p> 
-                </article>
-            </section>
-        </div>
+        <!-- 06 -->
+        <article class="project" id="lam">
+            <div class="project-fig"><img src="Resources/research/lam.svg" alt="Diagram: agent memory passes through a lossy compressor with an error bound epsilon into a compact memory; retrieval scores after compression stay within epsilon of the originals."></div>
+            <div class="project-head">
+                <span class="pnum">06</span>
+                <span class="badge venue">ICLR 2027 &middot; Under review</span>
+                <span class="badge role">Co-author</span>
+                <span class="badge topic">Agent memory &middot; Systems</span>
+            </div>
+            <h2 class="project-title">LAM: An Efficient and Controllable Lossy Agent Memory Framework</h2>
+            <p class="authors">Baixi Sun, Le Chen, <b>Anjir Ahmed Chowdhury</b>, Xiaolong Ma, Chih-Hsuan Yang, Mingze Xia, Syed Zawad, Sheng Di, Rajkumar Kettimuthu, Huihuo Zheng, Rajeev Thakur, Venkatram Vishwanath, Feng Yan</p>
+            <div class="project-grid single">
+                <p class="tldr">Agent memory grows with every interaction. LAM compresses stored memory with lossy compression while bounding how far retrieval scores can move, so memory shrinks and what the agent retrieves stays within an error bound the user controls.</p>
+            </div>
+            <div class="btns">
+                <a class="btn primary" href="https://arxiv.org/abs/2609.32256" target="_blank"><i class="fas fa-file-lines"></i>arXiv</a>
+                <a class="btn" href="https://arxiv.org/pdf/2609.32256" target="_blank"><i class="fas fa-file-pdf"></i>PDF</a>
+            </div>
+        </article>
+
+        <!-- 07 -->
+        <article class="project" id="prenas">
+            <div class="project-fig"><img src="Resources/research/prenas.svg" alt="Diagram: a search over candidate architectures, with cost estimated before training against a resource budget, ending in a selected model."></div>
+            <div class="project-head">
+                <span class="pnum">07</span>
+                <span class="badge venue">Manuscript &middot; In preparation</span>
+                <span class="badge role">Co-author</span>
+                <span class="badge topic">Efficient deep learning</span>
+            </div>
+            <h2 class="project-title">PRENAS: A Provident and Resource Efficient System for Neural Architecture Search</h2>
+            <p class="authors">Xu Dong, Xiaolong Ma, <b>Anjir Ahmed Chowdhury</b>, Syed Zawad, Rajkumar Kettimuthu, Feng Yan</p>
+            <div class="project-grid single">
+                <p class="tldr">A neural architecture search system that plans for compute before it trains, so the search stays within a fixed resource budget. This continues my earlier work on efficient deep learning.</p>
+            </div>
+        </article>
+
+        <section class="more">
+            <p>Looking for everything else, including earlier work on neural architecture search, federated learning and medical imaging?</p>
+            <a class="btn primary" href="publications.html"><i class="fas fa-list"></i>All publications</a>
+        </section>
     </main>
 
-    <!-- Expanded Research Modal -->
-    <div id="research-modal" class="research-modal">
-        <!-- Same modal content as before -->
-    </div>
-
-    <footer class="footer">
-        <p>© 2025 Anjir Ahmed Choudhury. All rights reserved.</p>
-    </footer>
-
+    <footer>&copy; 2026 Anjir Ahmed Chowdhury &middot; Last updated December 2026</footer>
 </body>
-
 </html>

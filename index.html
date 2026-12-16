@@ -3,168 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anjir Ahmed Choudhury - Home</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Anjir Ahmed Chowdhury | LLM Agents & Multi-Agent Systems</title>
+    <meta name="description" content="Anjir Ahmed Chowdhury, Ph.D. candidate at the University of Houston and visiting student at Argonne National Laboratory, working on LLM agents, multi-agent systems, agent evaluation and LLM post-training.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
-        <nav class="navbar">
-            <div class="site-title">
-                <a href="index.html">Anjir's Homepage</a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="news.html">News</a></li>
-                <li><a href="Files/AAC_CV.pdf" target="_blank">CV</a></li>
-                <li><a href="https://scholar.google.com/citations?user=8Ky_ZLUAAAAJ&hl=en&oi=ao" target="_blank">Publication</a></li>
+<body class="home">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="brand" href="index.html">Anjir Ahmed Chowdhury</a>
+            <ul>
+                <li><a href="index.html" class="active">About</a></li>
                 <li><a href="research.html">Research</a></li>
+                <li><a href="publications.html">Publications</a></li>
                 <li><a href="Experience.html">Experience</a></li>
+                <li><a href="cv.html">CV</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="main-content">
-        <!-- Left Column - Fixed Profile Section -->
-        <div class="left-column">
-            <section class="profile-section">
-                <img src="Resources/Profilepicture.jpg" alt="Profile Picture">
-                <div class="profile-header">
-                    <h1 class="profile-name">Anjir Ahmed Choudhury</h1>
-                    <div class="profile-title">Research Assistant & PhD Candidate @ University of Houston</div>
-                    <div class="profile-subtitle">Large Language Models (LLMs)</div>
+    <main id="content">
+        <!-- Intro -->
+        <section class="intro">
+            <div class="portrait-col">
+                <img class="portrait" src="Resources/Profilepicture.jpg" alt="Portrait of Anjir Ahmed Chowdhury">
+                <div class="tag-chip-row"><span class="role-chip">LLM Agents &amp; Multi-Agent Systems</span></div>
+                <div class="quick-facts">
+                    <div class="qf-pin"><i class="fas fa-location-dot"></i><span>Intelligent Data and Systems Lab</span></div>
+                    <div class="qf-pin"><i class="fas fa-location-dot"></i><span>Argonne National Laboratory</span></div>
+                    <div class="qf-pin"><i class="fas fa-location-dot"></i><span>IBM Research (collaboration)</span></div>
+                    <div class="qf-pin"><i class="fas fa-location-dot"></i><span>Houston, TX, USA</span></div>
                 </div>
-                <div class="profile-links">
-                    <ul class="link-list">
-                        <li>
-                            <a href="https://www2.cs.uh.edu/~fyan/research.html" target="_blank">
-                                <span class="link-icon"><i class="fas fa-location-dot" style="color:#000;"></i></span>
-                                <span>Intelligent Data and Systems Lab</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.google.com/maps/place/Houston,+TX" target="_blank">
-                                <span class="link-icon"><i class="fas fa-location-dot" style="color:#000;"></i></span>
-                                <span>Houston, TX, USA</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="mailto:aachowd4@cougarnet.uh.edu">
-                                <span class="link-icon"><i class="fas fa-envelope" style="color:#000;"></i></span>
-                                <span>Email</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://www.linkedin.com/in/anjir29/">
-                                <span class="link-icon"><i class="fab fa-linkedin" style="color:#0A66C2;"></i></span>
-                                <span>LinkedIn</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://github.com/anzir29">
-                                <span class="link-icon"><i class="fab fa-github"></i></span>
-                                <span>GitHub</span>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="https://scholar.google.com/citations?user=8Ky_ZLUAAAAJ&hl=en">
-                                <span class="link-icon"><i class="fas fa-graduation-cap" style="color:#4285F4;"></i></span>
-                                <span>Google Scholar</span>
-                            </a>
-                        </li>
-                    </ul>
+            </div>
+            <div>
+                <h1>Anjir Ahmed Chowdhury</h1>
+                <div class="role">Ph.D. Candidate, University of Houston &middot; Visiting Student, Argonne National Laboratory</div>
+                <p class="tagline">I build and evaluate LLM agents and multi-agent systems, and study how post-training changes what they can do.</p>
+                <p>
+                    My work asks what each part of an agent system actually contributes: a message passed between agents,
+                    a memory written for later, a skill learned during practice, or an adapter added to a shared model.
+                    I answer these questions with <strong>agent harnesses</strong> that make the contribution measurable,
+                    using counterfactual replay, noise-calibrated tests and pre-registered re-tests, and I use the
+                    answers to decide what belongs in context and what should move into the weights through
+                    <strong>LoRA-based post-training</strong>.
+                </p>
+                <p>
+                    I am a Ph.D. candidate in Computer Science at the University of Houston, advised by
+                    <a href="https://www2.cs.uh.edu/~fyan/" target="_blank">Dr. Feng Yan</a> in the Intelligent Data and Systems Lab,
+                    and a visiting student at <strong>Argonne National Laboratory</strong>, where I work with
+                    <a href="https://chihhsuan-yang.github.io/" target="_blank">Dr. Chih-Hsuan (Bella) Yang</a>
+                    on multi-agent systems and agent memory. I also collaborate with <strong>IBM Research</strong>
+                    (Dr. Syed Zawad) on token-efficient LLM post-training and GPU scheduling for inference serving.
+                    Before this I worked on neural architecture search, efficient deep learning and medical imaging.
+                </p>
+                <div class="callout"><strong>Looking for a Summer 2027 research internship</strong> in LLM agents, multi-agent systems, agent evaluation or post-training.</div>
+                <div class="links-row">
+                    <a href="mailto:aachowd4@cougarnet.uh.edu"><i class="fas fa-envelope"></i>Email</a>
+                    <a href="https://scholar.google.com/citations?user=8Ky_ZLUAAAAJ&hl=en" target="_blank"><i class="fas fa-graduation-cap"></i>Google Scholar</a>
+                    <a href="https://orcid.org/0000-0002-6544-1005" target="_blank"><i class="fab fa-orcid"></i>ORCID</a>
+                    <a href="https://github.com/anzir29" target="_blank"><i class="fab fa-github"></i>GitHub</a>
+                    <a href="https://www.linkedin.com/in/anjir29/" target="_blank"><i class="fab fa-linkedin"></i>LinkedIn</a>
+                    <a href="Files/AAC_CV.pdf" target="_blank"><i class="fas fa-file-lines"></i>CV</a>
                 </div>
-            </section>
+            </div>
+        </section>
 
-
-            <!-- Highlited News Section under Profile -->
-            <section class="News-under-profile">
-                <h2 class="section-title">📰 Highlited News</h2>
-                
-                <article class="news-card">
-                    <a href="news.html"><h5>📢Attended NeurIPS 2025</h5></a>
-                </article>
-
-                <article class="news-card">
-                    <a href="news.html"><h5>📌Received Bangladesh–Sweden Trust Fund (BSTF) Travel Grant</h5></a>
-                </article>
-
-                <article class="news-card">
-                    <a href="news.html"><h5>🧾Passed PhD RCE (Candidacy Exam)</h5></a>
-                </article>
-            </section>
-
-        </div>
-
-        <!-- Right Column - Main Content -->
-        <div class="right-column">
-            <section class="introduction-section">
-                <div class="introduction-text clearfix">
-                    <div class="image-container">
-                        <img src="Resources/HomepagePhoto.png" alt="Homepage Photo" class="intro-image">
-                    </div>
-
-                    <h2 class="section-title">👋 Welcome</h2>
-
-                    <p>
-                        I am <strong>Anjir Ahmed Chowdhury</strong>, a <strong>Ph.D. candidate in Computer Science at the University of Houston</strong>,
-                        specializing in <strong>Large Language Models (LLMs), parameter-efficient fine-tuning, neural architecture search,
-                        and synthetic data generation</strong>. My research focuses on <strong>making LLMs more efficient, scalable, and adaptable</strong>,
-                        particularly in <strong>multi-task and resource-constrained settings</strong>.
-                    </p>
-
-                    <p>
-                        I work on the <strong>design, optimization, and evaluation of LLM training pipelines</strong>, with an emphasis on
-                        <strong>PEFT methods (LoRA, AdaLoRA, Prefix Tuning)</strong>, <strong>prompt optimization</strong>, and
-                        <strong>architecture engineering</strong>. A central theme of my work is
-                        <strong>reducing computational and memory overhead while improving generalization</strong>, using techniques such as
-                        <strong>Neural Architecture Search (NAS)</strong>, <strong>continuous prompt learning</strong>, and
-                        <strong>synthetic data-driven alignment</strong>.
-                    </p>
-
-                    <p>
-                        Currently, I am a <strong>Research Assistant in the Intelligent Data and Systems Lab</strong> under
-                        <strong>Dr. Feng Yan</strong>, and I collaborate closely with researchers at
-                        <strong>IBM Research</strong> and <strong>Argonne National Laboratory</strong>. I have led and contributed to multiple
-                        projects resulting in <strong>peer-reviewed journal and conference publications</strong>, including ongoing
-                        submissions to <strong>ICLR</strong> and <strong>IEEE CCGrid</strong>.
-                    </p>
-
-                    <p>
-                        My broader interests include <strong>instruction tuning</strong>, <strong>reasoning in LLMs</strong>,
-                        <strong>scalable multi-GPU training</strong>, and <strong>automated model optimization</strong>. I am particularly
-                        excited about bridging <strong>theory and systems</strong> to build
-                        <strong>practical, efficient, and robust LLM solutions</strong>.
-                    </p>
-                </div>
-            </section>
-
-            <!-- Research Section under Introduction -->
-            <section class="research-under-profile">
-                <h2 class="section-title">🔬 Ongoing Research</h2>
-                
-                <article class="research-card">
-                    <span class="research-tag">Ongoing</span>
-                    <h3>📘📊Synthetic Data & Prompt Engineering for LLM Alignment</h3>
-                    <span class="Details"><a href="research.html">See Details</a></span>
-                </article>
-
-                <article class="research-card">
-                    <span class="research-tag">ICLR'26</span>
-                    <h3>🧩🎯PEML: Parameter-efficient Multi-Task Learning with Optimized Continuous Prompts</h3>
-                    <span class="Details"><a href="research.html">See Details</a></span>
-                </article>
-
-                <article class="research-card">
-                    <span class="research-tag">IEEE CCGrid'26</span>
-                    <h3>🧠⚡PRENAS: A Provident and Resource Efficient System for Neural Architecture Search</h3>
-                    <span class="Details"><a href="research.html">See Details</a></span>
-                </article>
-            </section>
-        </div>
+        <!-- Research themes -->
+        <section>
+            <h2 class="section-title">Research themes <span class="sub"><a href="research.html">Explore research &rarr;</a></span></h2>
+            <div class="themes">
+                <a class="theme" href="research.html#multi-agent">
+                    <div class="theme-art"><img src="Resources/illus/multi-agent.svg" alt=""></div>
+                    <h3>Multi-agent systems</h3>
+                    <p>When does one agent&rsquo;s message help another, and when is it safe to skip?</p>
+                </a>
+                <a class="theme" href="research.html#evaluation">
+                    <div class="theme-art"><img src="Resources/illus/evaluation.svg" alt=""></div>
+                    <h3>Agent evaluation</h3>
+                    <p>What does a message, memory or adapter actually contribute?</p>
+                </a>
+                <a class="theme" href="research.html#harnesses">
+                    <div class="theme-art"><img src="Resources/illus/harnesses.svg" alt=""></div>
+                    <h3>Agent harnesses</h3>
+                    <p>How can an agent learn reliably from its own practice?</p>
+                </a>
+                <a class="theme" href="research.html#post-training">
+                    <div class="theme-art"><img src="Resources/illus/post-training.svg" alt=""></div>
+                    <h3>LLM post-training</h3>
+                    <p>What should move from the context into the weights?</p>
+                </a>
+                <a class="theme" href="research.html#science">
+                    <div class="theme-art"><img src="Resources/illus/science.svg" alt=""></div>
+                    <h3>Agentic AI for science</h3>
+                    <p>How can agent teams reason through scientific problems?</p>
+                </a>
+                <a class="theme" href="publications.html#other">
+                    <div class="theme-art"><img src="Resources/illus/earlier.svg" alt=""></div>
+                    <h3>Earlier work</h3>
+                    <p>Neural architecture search, efficient deep learning and medical imaging.</p>
+                </a>
+            </div>
+        </section>
     </main>
 
-    <footer class="footer">
-        <p>© 2025 Anjir Ahmed Choudhury. All rights reserved.</p>
-    </footer>
+    <footer>&copy; 2026 Anjir Ahmed Chowdhury &middot; Last updated December 2026</footer>
 </body>
 </html>
